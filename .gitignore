@@ -365,3 +365,9 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# XML documentation is generated from the API source during build.
+/Aggregator.WebApi/Aggregator.WebApi.xml
+/Customer.Microservice/Customer.Microservice.xml
+/Order.Microservice/Order.Microservice.xml
+/Product.Microservice/Product.Microservice.xml

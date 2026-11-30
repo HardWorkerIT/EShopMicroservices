@@ -4,7 +4,7 @@ echo  EShop Microservices - Stopping...
 echo ========================================
 echo.
 
-docker-compose stop
+docker compose stop
 
 if %errorlevel% equ 0 (
     echo.
